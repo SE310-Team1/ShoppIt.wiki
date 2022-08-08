@@ -8,9 +8,9 @@
 - Wrote contribution guidelines
 - Made to-do list
 - Initial design tasks
--- Blair - Database schema
--- Owen - Defaults setup
--- Seaton - Basic class diagram
--- Steven - GUI
--- Wiktor - Database setup
+ - Blair - Database schema
+ - Owen - Defaults setup
+ - Seaton - Basic class diagram
+ - Steven - GUI
+ - Wiktor - Database setup
 - Decided on next meeting (Wed 2022-08-10 5:00PM)
