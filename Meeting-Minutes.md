@@ -11,6 +11,6 @@
   - Blair - Database schema
   - Owen - Defaults setup
   - Seaton - Basic class diagram
-  - Steven - GUI
+  - Steven - GUI mockup
   - Wiktor - Database setup
 - Decided on next meeting (Wed 2022-08-10 5:00PM)
