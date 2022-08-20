@@ -14,3 +14,9 @@
   - Steven - GUI mockup
   - Wiktor - Database setup
 - Decided on next meeting (Wed 2022-08-10 5:00PM)
+
+2022-08-20 12:00pm-1:42pm
+- Discussed and clarified tasks
+  - Popups, search functionality, flow chart
+- Assigned tasks
+- Next meeting (Sun 2022-08-21 12:00pm)
