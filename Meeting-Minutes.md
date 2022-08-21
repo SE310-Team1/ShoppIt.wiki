@@ -20,3 +20,15 @@
   - Popups, search functionality, flow chart
 - Assigned tasks
 - Next meeting (Sun 2022-08-21 12:00pm)
+
+2022-08-21 12:00pm
+- Caught up on work done
+- Clarified some questions
+- Sorted out file structure
+- Next meeting (Mon 2022-08-22 10:00am)
+
+2022-08-22 10:00am
+- Caught up on work done
+- Clarified some questions
+- Reassigned some tasks
+- Added task for getting and storing lists
