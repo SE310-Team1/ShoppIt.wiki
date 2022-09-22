@@ -39,10 +39,10 @@
 
 2022-09-19 2:00pm
 
-# Attendance
+### Attendance
 All of team 3
 
-# Discussed
+### Discussed
 Went over project brief together 
 Checked that everyone had the project set up
 Prepared questions to original team and organised gaining access to repo (Patrick to organise this)
@@ -50,5 +50,5 @@ Set up a calendar to establish deadlines
 Worked through current project and prioritised changes to make to project 
 Assigned prioritised tasks to each team member (In brief summary document)
 
-# Next steps
+### Next steps
 Once we get access to the repo, begin working on assigned tasks. If assigned task is completed, pick up one of the lower priority tasks. Next meeting scheduled for Saturday 24th September.
