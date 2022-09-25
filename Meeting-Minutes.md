@@ -53,7 +53,7 @@ All of team 3
 ### Next steps
 Once we get access to the repo, begin working on assigned tasks. If assigned task is completed, pick up one of the lower priority tasks. Next meeting scheduled for Saturday 24th September.
 
-### 2022-09-25 7:00pm
+## 2022-09-25 7:00pm
 
 ### Attendance
 All of team 3
