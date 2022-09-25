@@ -59,10 +59,10 @@ Once we get access to the repo, begin working on assigned tasks. If assigned tas
 All of team 3
 
 ### Discussed
-- Progress so far in addressing our assigned issues
-- Went through existing issues from prior team
+- Progress so far in addressing our assigned issues (most people still making a start)
+- Went through existing issues from the prior team
 - Plan for presentation 
-- Presentation attendance
+- Presentation attendance (Sam is unable to attend, everyone else is attending at this point)
 
 ### Next steps
 Continue working on our issues, with main issues to be completed by Wednesday. Presentation plan to be completed on Thursday. Next meeting on Wednesday. 
