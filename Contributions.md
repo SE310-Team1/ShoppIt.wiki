@@ -1,3 +1,4 @@
+# Team 3
 ## Jiazhi Zhou
 - Fixed adding item to list from Item Popup to New List screen
 
