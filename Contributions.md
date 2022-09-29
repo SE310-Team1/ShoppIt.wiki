@@ -11,6 +11,6 @@ Fixed window resize responsiveness
 ## Patrick Oliver
 
 ## Samantha Mebius
-Added the missing navigation to the application and made navigating button labels more meaningful.
-Improved the appeal of the GUI by adding colours, fonts and general styling.
-Kept meeting minutes documentation up to date.
+- Added the missing navigation to the application and made navigating button labels more meaningful
+- Improved the appeal of the GUI by adding colours, fonts and general styling
+- Kept meeting minutes documentation up to date
