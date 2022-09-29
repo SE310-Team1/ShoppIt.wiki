@@ -1,6 +1,7 @@
 ## Jiazhi Zhou
 
 ## Karan Thakur
+Fixed incorrect entries that were in the database so that all items are correctly displayed when clicked in the popup window
 
 ## Michael McCormack
 Fixed window resize responsiveness
