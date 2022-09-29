@@ -66,3 +66,15 @@ All of team 3
 
 ### Next steps
 Continue working on our issues, with main issues to be completed by Wednesday. Presentation plan to be completed on Thursday. Next meeting on Wednesday. 
+
+## 2022-09-25 7:30pm
+
+### Attendance
+All of team 3
+
+### Discussed
+- Progress so far in addressing our assigned issues
+- Presentation logistics, Sam to do the bulk of presentation prep as wont be attending
+
+### Next steps
+Finish working on issues ASAP so that the app is polished. 
