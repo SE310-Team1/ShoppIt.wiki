@@ -36,6 +36,7 @@
 - Added task for getting and storing lists
 
 # Team 3
+# Assignment 2
 
 ## 2022-09-19 2:00pm
 
@@ -78,3 +79,13 @@ All of team 3
 
 ### Next steps
 Finish working on issues ASAP so that the app is polished. 
+
+# Assignment 3
+
+## 2022-10-5 7:30pm
+
+### Attendance
+
+### Discussed
+
+### Next steps
