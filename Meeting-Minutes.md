@@ -85,7 +85,15 @@ Finish working on issues ASAP so that the app is polished.
 ## 2022-10-5 7:30pm
 
 ### Attendance
+All of team 3
 
 ### Discussed
+- Went through A3 brief together
+- Obtained team 1's project proposal
+- Went through the project and picked out potential areas for refactoring and places to add functionality
+- Prioritised new features, bug fixes and the most important refactor's
 
 ### Next steps
+- Next Meeting - Saturday 8 October
+- Allocate tasks based on the issues found with the database
+- Everyone to read up on hibernate
