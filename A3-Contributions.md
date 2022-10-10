@@ -15,4 +15,4 @@
 - 
 
 ## Samantha Mebius
-- 
+- Refactored styling method
