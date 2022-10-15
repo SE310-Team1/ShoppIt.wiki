@@ -1,1 +1,13 @@
-# Added features
+## Added features
+
+***
+* 
+***
+## Bug fixes
+***
+* 
+***
+## Refactor
+***
+* 
+***
