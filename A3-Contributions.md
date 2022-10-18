@@ -5,7 +5,9 @@
 - Added list card listener
 
 ## Karan Thakur
--
+- Helped with refactoring database manager and improved HQL queries
+- Fixed the order of the database items in terms of displaying alphabetically and added method to sort it
+- Helped with general refactor in terms of comments and code smells
 
 ## Michael McCormack
 - Refactored how database managers are opened and closed
