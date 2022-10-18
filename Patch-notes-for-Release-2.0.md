@@ -10,7 +10,7 @@
 
 # Features
 ## New Functionality
-* Added ability to name shopping lists and give them a description ([#112](https://github.com/SE310-Team1/ShoppIt/issues/112))
+* Added ability to edit shopping list title, description and items ([#112](https://github.com/SE310-Team1/ShoppIt/issues/112))
 * Added button to toggle between application themes ([#108](https://github.com/SE310-Team1/ShoppIt/issues/108))
 * Display shopping list title and description (on hover) to Main scene ([#110](https://github.com/SE310-Team1/ShoppIt/issues/110))
 
