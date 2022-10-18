@@ -1,11 +1,15 @@
+# Release 2.0
+- Release date: 18 October 2022
+
 # Features
 ## New Functionality
-* Added ability to name shopping lists and give them a description
+* Added ability to name shopping lists and give them a description ([#112](https://github.com/SE310-Team1/ShoppIt/issues/112))
 * Improved the displaying of shopping lists on the main scene
-* Alphabetical ordering when adding and searching for items
+* Alphabetical ordering when adding and searching for items ([#115](https://github.com/SE310-Team1/ShoppIt/issues/115))
+* Added cropped images to food list items ([#127](https://github.com/SE310-Team1/ShoppIt/issues/127) [#120](https://github.com/SE310-Team1/ShoppIt/issues/120))
 
 ## Styling
-* Improved card view style
+* Improved appearance of food list card view ([#111](https://github.com/SE310-Team1/ShoppIt/issues/111))
 
 # Bug fixes
 * [Fixed inability to access list from Main scene](https://github.com/SE310-Team1/ShoppIt/issues/123)
