@@ -8,7 +8,9 @@
 * Improved card view style
 
 # Bug fixes
-* 
+* [Fixed inability to access list from Main scene](https://github.com/SE310-Team1/ShoppIt/issues/123)
+* [Fixed title and description being reset upon navigating away from NewList scene](https://github.com/SE310-Team1/ShoppIt/issues/129)
+* [Fixed title and description not being shown in IndividualList scene](https://github.com/SE310-Team1/ShoppIt/issues/128)
 
 # Refactor
 ## List model refactor
