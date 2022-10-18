@@ -1,6 +1,6 @@
 # Team 3
 ## Jiazhi Zhou
-- Helped refactor jpql manager
+- Helped refactor JPQL manager
 - Implemented list card display controller and FXML that shows in main scene
 - Added list card listener
 
@@ -14,7 +14,8 @@
 - Added extra styling to individual food items. (Now includes images, calories and price)
 
 ## Ou-An Chuang
-- 
+- Refactored JPQL methods in the DatabaseManager class
+- Fixed minor bugs for fetching items and shopping list UI integration (title and description)
 
 ## Patrick Oliver
 - Added new shopping list model
