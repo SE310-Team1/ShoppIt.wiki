@@ -8,7 +8,8 @@
 -
 
 ## Michael McCormack
-- 
+- Added try-catch-finally statements to open and close database managers
+- Added extra styling to individual food items. (Now includes images, calories and price)
 
 ## Ou-An Chuang
 - 
