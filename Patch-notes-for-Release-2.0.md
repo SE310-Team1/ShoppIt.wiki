@@ -4,12 +4,14 @@
 # Features
 ## New Functionality
 * Added ability to name shopping lists and give them a description ([#112](https://github.com/SE310-Team1/ShoppIt/issues/112))
-* Improved the displaying of shopping lists on the main scene
+* Added button to toggle between application themes ([#108](https://github.com/SE310-Team1/ShoppIt/issues/108))
+* Display shopping list title and description (on hover) to Main scene ([#110](https://github.com/SE310-Team1/ShoppIt/issues/110))
+
+## Appearance
 * Alphabetical ordering when adding and searching for items ([#115](https://github.com/SE310-Team1/ShoppIt/issues/115))
 * Added cropped images to food list items ([#127](https://github.com/SE310-Team1/ShoppIt/issues/127) [#120](https://github.com/SE310-Team1/ShoppIt/issues/120))
-
-## Styling
 * Improved appearance of food list card view ([#111](https://github.com/SE310-Team1/ShoppIt/issues/111))
+* Improved the displaying of shopping lists on the main scene ([#110](https://github.com/SE310-Team1/ShoppIt/issues/110))
 
 # Bug fixes
 * [Fixed inability to access list from Main scene](https://github.com/SE310-Team1/ShoppIt/issues/123)
