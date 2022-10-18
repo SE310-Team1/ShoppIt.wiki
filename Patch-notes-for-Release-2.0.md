@@ -27,16 +27,22 @@
 
 # Refactor
 ## List model refactor
-One area that we decided to refactor was how shopping list information was represented in the application. A new shopping list model class was created to replace the old method of storing lists, which made the shopping lists easier to understand and use. Previously lists were stored as Ids attached to each item so that when we wanted to add a FoodItem to a list we needed to create a new Item object and add a reference to the FoodItem and the ListId into this new Item, which is shown in the image below.
+We decided to refactor how shopping list information was represented in the application. A new shopping list model class was created to replace the old method of storing lists, which made lists easier to understand and use. Previously, lists were stored as IDs, which were attached to each item. This meant that in order to add a FoodItem to a list, we needed to create a new Item object and add a reference to both the FoodItem and the ListId into this new Item (displayed below).
 
 ![image](https://user-images.githubusercontent.com/79772678/195969003-70fa83b2-9631-48a2-a221-be4aa221fe59.png)
 
-Our refactor adds a new shopping list model class that replaces the old Item class. The ShoppingList model stores a set of all of the items that are on the list and each new list has a unique Id. It removes the need for a listId as it stores references to each FoodItem in a centralized set. These ShoppingLists are stored in their own table in the database. The previous list from the above image is displayed using the new implementation in the image below.
+Our refactor adds a new shopping list model class that replaces the old Item class. The ShoppingList model stores a set of all of the items that are on the list. Each new list has a unique ID. This removes the need for a list ID as it stores references to each FoodItem in a centralised set. These ShoppingLists are stored in their own table in the database. (Above  list image is displayed using the new implementation below image).
 
 ![image](https://user-images.githubusercontent.com/79772678/195970222-e416f539-678f-4846-a801-10376efbb2f1.png)
 
-This refactor makes working with shopping lists in the code and retrieving lists from the database much easier to understand. Instead of having to retrieve all of the items from the database and check the list Id of each item to get the different lists, we can now just get all of the shopping lists using jpql. The change makes it much simpler to add or remove lists, and it's easier to get all the items in a particular list. It makes it much easier to store new information on lists like a title or a description. This refactor has made how lists are represented in the code more understandable, making the code easier to understand and thus maintain. 
+This refactor makes working with shopping lists and retrieving lists from the database more understandable. Instead of having to retrieve items from the database and check their list ID to get the different lists, we can retrieve all shopping lists using JPQL. The refactor has made the representation of lists more intuitive, making them easier to understand and thus maintain. 
 
 ## JPQL query methods in DatabaseManager
+
+We identified the methods for handling JPQL queries in the DatabaseManager class as a potential module to refactor. All queries were initially handled by a single getFromDatabase method in the DatabaseManager in which the JPQL query string is passed in. This meant other classes needed to define the queries themselves, increasing the likelihood of developer errors.
+
+In our refactor, we added two methods for retrieving tables and attributes for model classes.  By adding methods each responsible for retrieving certain database information (e.g: table or attribute), we were able to limit direct access to the database and encourage other classes to use the provided methods. This resolves the problem detailed above and was implemented in [PR #104](https://github.com/SE310-Team1/ShoppIt/pull/104). 
+
+Additionally, this also allows us to add more types of queries classes may use. This was demonstrated in [PR #116](https://github.com/SE310-Team1/ShoppIt/pull/116) by adding the getTableSorted method to return a sorted list of items.
 
 ## Move FXML styling to centralised CSS file
