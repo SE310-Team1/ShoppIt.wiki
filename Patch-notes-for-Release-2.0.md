@@ -43,6 +43,6 @@ We identified the methods for handling JPQL queries in the DatabaseManager class
 
 In our refactor, we added two methods for retrieving tables and attributes for model classes.  By adding methods each responsible for retrieving certain database information (e.g: table or attribute), we were able to limit direct access to the database and encourage other classes to use the provided methods. This resolves the problem detailed above and was implemented in [PR #104](https://github.com/SE310-Team1/ShoppIt/pull/104). Additionally, this also allows us to add more types of queries classes may use. This was demonstrated in [PR #116](https://github.com/SE310-Team1/ShoppIt/pull/116) by adding the getTableSorted method to return a sorted list of items.
 
-### CSS properties migrated to single stylesheet
+## CSS properties migrated to single stylesheet
 
 Prior to this release, all CSS properties had been individually defined in the FXML files for each scene. This meant that for a change to be made in say, the main theme colour across the application, each element would need to be individually modified. Now, these properties have been migrated to a single CSS stylesheet with variables like colours defined as constants. This way, design changes can be made efficiently across the application and new scenes are given inherent styling.
