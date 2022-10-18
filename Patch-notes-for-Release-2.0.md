@@ -1,8 +1,11 @@
 ## Added features
 * Added ability to name shopping lists and give them a description
 * Improved the displaying of shopping lists on the main scene
+* Alphabetical ordering when adding and searching for items
+
 ## Bug fixes
 * 
+
 ## Refactor
 ### List model refactor
 One area that we decided to refactor was how shopping list information was represented in the application. A new shopping list model class was created to replace the old method of storing lists, which made the shopping lists easier to understand and use. Previously lists were stored as Ids attached to each item so that when we wanted to add a FoodItem to a list we needed to create a new Item object and add a reference to the FoodItem and the ListId into this new Item, which is shown in the image below.
