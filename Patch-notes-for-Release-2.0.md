@@ -1,5 +1,12 @@
 # Release 2.0
 - Release date: 18 October 2022
+- Contributors:
+  - Jiazhi Zhou
+  - Karan Thakur
+  - Michael McCormack
+  - Ou-An Chuang
+  - Patrick Oliver
+  - Samantha Mebius
 
 # Features
 ## New Functionality
