@@ -15,7 +15,9 @@
 - 
 
 ## Patrick Oliver
-- 
+- Added new shopping list model
+- Refactored Item model 
+- Added saving of list title and description
 
 ## Samantha Mebius
 - Refactored styling method
