@@ -39,7 +39,7 @@ This refactor makes working with shopping lists and retrieving lists from the da
 
 ## JPQL query methods in DatabaseManager
 
-We identified the methods for handling JPQL queries in the DatabaseManager class as a potential module to refactor. All queries were initially handled by a single getFromDatabase method in the DatabaseManager in which the JPQL query string is passed in. This meant other classes needed to define the queries themselves, increasing the likelihood of developer errors.
+We identified the methods for handling JPQL queries in the DatabaseManager class as a potential module to refactor. All queries were initially handled by a single getFromDatabase method in the DatabaseManager in which the JPQL query string is passed in. This meant other classes needed to define the queries themselves, increasing the likelihood of developer errors and reducing maintainability.
 
 In our refactor, we added two methods for retrieving tables and attributes for model classes.  By adding methods each responsible for retrieving certain database information (e.g: table or attribute), we were able to limit direct access to the database and encourage other classes to use the provided methods. This resolves the problem detailed above and was implemented in [PR #104](https://github.com/SE310-Team1/ShoppIt/pull/104). 
 
