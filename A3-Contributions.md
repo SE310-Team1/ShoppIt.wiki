@@ -16,3 +16,5 @@
 
 ## Samantha Mebius
 - Refactored styling method
+- Implemented theme-changing functionality
+- Cleaned up item images
