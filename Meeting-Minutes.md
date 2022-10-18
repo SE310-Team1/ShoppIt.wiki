@@ -97,3 +97,31 @@ All of team 3
 - Next Meeting - Saturday 8 October
 - Allocate tasks based on the issues found with the database
 - Everyone to read up on hibernate
+
+## 2022-10-8 7:30pm
+
+### Attendance
+All of team 3
+
+### Discussed
+- Divided up work the work that we prioritised between us
+
+### Next steps
+- Next Meeting - Tuesday 18 October
+- Continue with tasks prior to Tuesday's deadline
+
+## 2022-10-18 2:30pm
+
+### Attendance
+All of team 3
+
+### Discussed
+- Cleared current pull requests
+- Assigned remaining urgent issues
+- Updated documentation
+
+### Next steps
+- Finalise the patch notes
+- Submission!
+
+
